@@ -33,6 +33,6 @@ The dataset does not include every factor that could affect shopping decisions. 
 - **Zuwairiyah Bari:** Found the dataset, worked on the presentation slides, and analyzed Research Question 2 in R.
 - **Nhien Phan:** Adjusted the presentation slides, helped with the presentation materials, and analyzed Research Question 1 in R.
 
-## Project file
+## Presentation
 
-The presentation will be included in this repository.
+The project presentation contains the full research questions, test setup, results, and discussion.
